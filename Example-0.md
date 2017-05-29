@@ -1,4 +1,4 @@
-Here you can see a simple example of using 'vpsys'. 
+Here you can see a simple example of using **VPSYS**. 
 
     &src a: func = "sin"       # source is sinusoid
     &sync b: fname = "sin.dat" # result will be saved into the file "sin.dat"
