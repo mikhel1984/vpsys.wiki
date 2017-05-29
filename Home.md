@@ -1,5 +1,4 @@
-# vpsys
-Console program for dinamical systems modelling
+**VPSYS** is a console program for dynamical systems modelling.
 
 Main features are:
 * processing the graph-like systems, where edges mean links
