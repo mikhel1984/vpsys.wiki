@@ -37,7 +37,7 @@ Chains are also possible.
 
 Use _?_ to get help about connectors.
 
-Let's create a simple scheme. It will print points of sinusoid. The scheme consists of 2 elements: source creates a sinusoid while sink re-translates the stream to the screen. 
+Let's create a simple scheme. It will print points of sinusoid. The scheme consists of 2 elements: source creates a sinusoid while sink re-translates the stream to the screen (because of my bad English sink is transformed into sync..). 
 
     &SRC a: func = "sin"    # source is a generator of sinusoidal signal
     &SYNC b                 # output to the screen by default
